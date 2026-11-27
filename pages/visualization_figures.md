@@ -45,7 +45,7 @@ header: no
 <div class="row t30">
     <div class="medium-6 columns b30">
         <img src="{{ site.urlimg }}balmer_break_grizy.gif" alt="">
-        <p>When observing a passive galaxy spectrum, we see a sharp drop off in flux around 400 nm. As the galaxy becomes further away, we can see this break shifting to higher wavlengths. When we only have the images collected by filters, rather than the entire spectrum, we see this feature as the galaxy vanishes from our image. The correlation of when the galaxy disappears is closely linked to its distance!</p>
+        <p>When observing a passive galaxy spectrum, we see a sharp drop off in flux around 400 nm. As the galaxy is moved farther away, we can see this break shifting to higher wavelengths. When we only have the images collected by filters, rather than the entire spectrum, we see this spectral feature as the galaxy vanishing from our image. There is a tight correlation between the galaxy disappearing and its distance!</p>
     </div><!-- /.medium-6.columns -->
 
     <div class="medium-6 columns b30">
