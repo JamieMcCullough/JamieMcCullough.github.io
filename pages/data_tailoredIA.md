@@ -24,7 +24,7 @@ The intrinsic alignment (IA) of galaxies is a major systematic limiting the prec
 <img src="{{site.urlimg}}tailored_ia_summary.png" class="center" height=auto width=700px>
 
 ## Available data products
-- Read the <strong>paper</strong>: <a href="">arxiv</a>, <a href="">journal (TBA)</a>
+- Read the <strong>paper</strong>: <a href="https://arxiv.org/abs/2611.36460">arxiv</a>, <a href="">journal (TBA)</a>
 - Read the previous direct measurements paper using DESI Y1:<br><a href="">_Siegel, McCullough, et al. (2025)_</a>
 - To access the DESI $$w_{g+}$$ measurements for the sSFR and stellar mass splits in this work:<br>
 
