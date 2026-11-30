@@ -7,8 +7,8 @@ title:  "Research Projects"
 ---
 <div class="row t60">
     <div class="medium-4 columns b15">
-        <img src="https://lsstdesc.org/assets/img/logo.png" alt="Credit: LSST/DESC" height=200px width=auto class="center">
-        <p style="text-align:center"><br><br><br><br>Galaxy property and data driven intrinsic alignment models in the <a href="https://lsstdesc.org/">Dark Energy Science Collaboration (DESC)</a>.<br><br>McCullough <em>et al.</em> (in prep)</p>
+        <img src="{{site.urlimg}}tailored_ia_summary.png" alt="" height=200px width=auto class="center">
+        <p style="text-align:center"><br><br><br><br>Galaxy property informed data-driven intrinsic alignment priors for weak lensing surveys. See the <a href="{{site.url}}/data/tailoredIA/">data release page</a>.<br><br><a href="https://arxiv.org/abs/2611.36460">McCullough <em>et al.</em> 2026</a></p>
         </div><!-- /.medium-4.columns -->
     <div class="medium-4 columns b15">
         <img src="{{site.urlimg}}bluebaryon_summary_cropped.png" alt="" height=auto width=340px class="center">
